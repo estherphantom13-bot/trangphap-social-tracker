@@ -5,7 +5,7 @@ Dashboard tiếng Việt, tone hồng, responsive và dark mode. Thu thập kế
 ## Cài đặt
 1. Repo public, main. Mở Apify Console > Billing, giữ gói Free (5 USD credit, không nâng cấp).
 2. Apify Console > Settings > API & Integrations > Create new token. Không đưa token vào code hoặc chat.
-3. GitHub repo > Settings > Secrets and variables > Actions > New repository secret, tên APIFY_TOKEN, giá trị token. Token có thể hết hạn nên lưu ý ngày hết hạn.
+3. GitHub repo > Settings > Secrets and variables > Actions > New repository secret, tên APIFY_TOKEN, giá trị token. Token riêng hết hạn 29/03/2027 UTC; cần gia hạn hoặc thay token trước ngày đó. Chỉ cấp Read, Run, List runs cho sáu Actor, restricted mode, truy cập kho mặc định của lần chạy và Create cho kho mới (request queue), không cấp quyền đọc/sửa mọi kho có sẵn.
 4. Settings > Pages > Deploy from a branch > main > /docs > Save.
 5. Settings > Actions > General: bảo đảm workflow có quyền contents:write; không dùng PAT nếu không cần.
 6. Actions > Trang Phap Social Tracker > Run workflow > main. Kiểm tra logs và docs/data.json. Workflow push chỉ chạy unit tests, không gọi Apify.
@@ -21,9 +21,9 @@ Dashboard tiếng Việt, tone hồng, responsive và dark mode. Thu thập kế
 | Xiaohongshu | 庄法 | dataxapi/xiaohongshu-scraper |
 | YouTube | Trang Pháp | streamers/youtube-scraper |
 
-Input và output đối chiếu tài liệu tại https://apify.com/ACTOR/input-schema và /output-schema; Threads dùng README output example. YouTube lấy video và Shorts, không tải video/phụ đề hay comment text. Facebook đang bảo trì tại thời điểm đối chiếu. DataXAPI có giới hạn mẫu riêng trên Free. Chưa xác thực chạy thật nếu thiếu token.
+Input và output đối chiếu tài liệu tại https://apify.com/ACTOR/input-schema và /output-schema; Threads dùng README output example. YouTube lấy video và Shorts, không tải video/phụ đề hay comment text. Facebook đang bảo trì tại thời điểm đối chiếu. DataXAPI có giới hạn mẫu riêng trên Free. Đã chạy thật ngày 28/12/2026. Facebook cũng hỗ trợ permalink_url và play_count của Reel; nếu không có ngày đăng hoặc tương tác thì giữ null.
 
-Cron chạy hàng ngày 23:00 UTC (06:00 VN), kiểm tra parity ngày để thu thập cách ngày. Run tay được phép, ngày nghỉ không gọi API. GitHub có thể trễ lịch; lịch tự động có thể bị tắt sau 60 ngày không hoạt động. Dashboard đọc raw JSON từ main để cập nhật dù commit của GITHUB_TOKEN không kích hoạt Pages build.
+Cron chạy hàng ngày 23:00 UTC (06:00 VN), kiểm tra parity ngày để thu thập cách ngày. Run tay được phép; chọn retry_failed_only để chỉ chạy lại nền tảng đang lỗi, tránh dùng credit cho nền tảng đã thành công. Ngày nghỉ không gọi API. GitHub có thể trễ lịch; lịch tự động có thể bị tắt sau 60 ngày không hoạt động. Dashboard đọc raw JSON từ main để cập nhật dù commit của GITHUB_TOKEN không kích hoạt Pages build.
 
 ## Ngân sách
 6 × 0.05 × 16 = 4.80 USD dự phòng tối đa tháng dương lịch. Giữ cap 0.05 USD/Actor thấp hơn trần yêu cầu 0.06. Facebook 10 bài mặc định do giá niêm yết 0.005 USD/bài, các nền tảng khác tối đa 20 bài; giới hạn thực tế có thể thấp hơn do giá. Trước khi gọi Actor kiểm tra pricing model, giới hạn PPE qua maxTotalChargeUsd và PPR qua maxItems. Bỏ qua nếu không xác minh giá. Ngân sách dự phòng không phải billing thực tế; có thể khác chu kỳ Apify hoặc nếu workflow bị hủy trước commit. Không nâng cấp gói trả phí. Tài nguyên, giới hạn Actor và giá có thể thay đổi.

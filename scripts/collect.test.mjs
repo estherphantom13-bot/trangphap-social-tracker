@@ -25,3 +25,8 @@ test('unknown and unsafe links',()=>{assert.equal(count(null),null);assert.equal
 test('five other actor adapters',()=>{
  const fixtures={facebook:{postId:'f',url:'https://facebook.com/posts/1',likesCount:4},tiktok:{id:'t',webVideoUrl:'https://tiktok.com/@a/video/2',diggCount:4},threads:{postId:'th',url:'https://threads.com/@a/post/3',likeCount:4},weibo:{kind:'post',id:'w',url:'https://weibo.com/1/4',metrics:{likes:4}},xiaohongshu:{kind:'note',id:'x',url:'https://xiaohongshu.com/explore/5',metrics:{likes:4}}};for(const [k,r] of Object.entries(fixtures)){const post=normalize(k,r);assert.equal(post.like,4);assert.equal(Object.keys(post).length,8);}
 });
+
+test('Facebook raw Reel result uses permalink and play count',()=>{
+ const p=normalize('facebook',{id:'123',permalink_url:'https://www.facebook.com/reel/123/',play_count:1234});
+ assert.equal(p.link,'https://www.facebook.com/reel/123/');assert.equal(p.view,1234);assert.equal(p.like,null);assert.equal(p.publishedAt,null);
+});

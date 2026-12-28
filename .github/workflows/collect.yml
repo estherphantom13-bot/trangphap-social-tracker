@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '0 23 * * *'
   workflow_dispatch:
+    inputs:
+      retry_failed_only:
+        description: Chỉ quét lại nền tảng bị lỗi
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ['config.json', 'scripts/**', 'docs/index.html', '.github/workflows/collect.yml']
@@ -53,6 +58,7 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          RETRY_FAILED_ONLY: ${{ inputs.retry_failed_only }}
         run: node scripts/collect.mjs
       - name: Publish updated dataset
         if: always() && steps.collect.outcome != 'skipped' && steps.gate.outputs.run == 'true'

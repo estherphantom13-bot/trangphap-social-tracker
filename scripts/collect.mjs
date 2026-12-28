@@ -42,7 +42,7 @@ export function normalize(p,r){
   if(!r||typeof r!=='object'||r.error||r.found===false)return null;
   let a;
   switch(p){
-    case 'facebook':a=[r.postId??r.id,r.url,r.date??r.time,r.likesCount??r.likes,r.commentsCount,r.sharesCount,r.viewsCount];break;
+    case 'facebook':a=[r.postId??r.id,r.url??r.permalink_url??r.canonical_uri_with_fallback,r.date??r.time,r.likesCount??r.likes,r.commentsCount,r.sharesCount,r.viewsCount??r.play_count];break;
     case 'tiktok':a=[r.id,r.webVideoUrl,r.createTimeISO??r.createTime,r.diggCount,r.commentCount,r.shareCount,r.playCount];break;
     case 'threads':if(r.isReply===true)return null;a=[r.postId??r.postCode,r.url,r.createdAt??r.timestamp,r.likeCount,r.replyCount,r.shareCount??r.repostCount,r.viewCount];break;
     case 'weibo':if(r.kind&&r.kind!=='post')return null;a=[r.id,r.url,r.published_at,r.metrics?.likes,r.metrics?.comments,r.metrics?.reposts,r.metrics?.views];break;
@@ -137,6 +137,7 @@ export async function collect(){
   const result=()=>({schemaVersion:1,updatedAt:now(),budget:{month,reservedUsd:reserve/10000,monthlyBudgetUsd:budget},platforms:statuses,posts:[...store.values()].sort((a,b)=>(b.publishedAt??'').localeCompare(a.publishedAt??'')||a.id.localeCompare(b.id))});
   for(const p of platforms){
     const s=c.platforms?.[p],old=statuses[p];
+    if(process.env.RETRY_FAILED_ONLY==='true'&&old?.status!=='error'){if(old)statuses[p]={...old,added:0};continue;}
     const st={enabled:s?.enabled===true,status:'pending',message:'',lastAttemptAt:now(),lastSuccessAt:old?.lastSuccessAt??null,scanned:0,added:0};
     statuses[p]=st;
     try{
