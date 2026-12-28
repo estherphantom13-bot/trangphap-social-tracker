@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:08:56.474Z",
+  "updatedAt": "2026-12-28T05:45:59.632Z",
   "budget": {
     "month": "2026-12",
-    "reservedUsd": 0.45,
+    "reservedUsd": 0.5,
     "monthlyBudgetUsd": 4.8
   },
   "platforms": {
@@ -14,7 +14,7 @@
       "lastAttemptAt": "2026-12-28T05:07:33.298Z",
       "lastSuccessAt": "2026-12-28T05:07:44.594Z",
       "scanned": 10,
-      "added": 10
+      "added": 0
     },
     "tiktok": {
       "enabled": true,
@@ -23,16 +23,16 @@
       "lastAttemptAt": "2026-12-28T05:07:44.595Z",
       "lastSuccessAt": "2026-12-28T05:08:10.415Z",
       "scanned": 16,
-      "added": 16
+      "added": 0
     },
     "threads": {
       "enabled": true,
-      "status": "warning",
-      "message": "Quét 10 bài · 10 bài mới · 1 dòng bỏ qua",
-      "lastAttemptAt": "2026-12-28T05:01:45.274Z",
-      "lastSuccessAt": "2026-12-28T05:02:06.405Z",
+      "status": "success",
+      "message": "Quét 10 bài · 10 bài mới",
+      "lastAttemptAt": "2026-12-28T05:45:42.782Z",
+      "lastSuccessAt": "2026-12-28T05:45:59.631Z",
       "scanned": 10,
-      "added": 0
+      "added": 10
     },
     "weibo": {
       "enabled": true,
@@ -59,7 +59,23 @@
       "lastAttemptAt": "2026-12-28T05:08:10.417Z",
       "lastSuccessAt": "2026-12-28T05:08:56.472Z",
       "scanned": 14,
-      "added": 14
+      "added": 0
+    }
+  },
+  "monthlyChanges": {
+    "2026-12": {
+      "threads": {
+        "newPosts": 10,
+        "observations": 10,
+        "like": 0,
+        "comment": 0,
+        "share": 0,
+        "view": 0,
+        "likePairs": 0,
+        "commentPairs": 0,
+        "sharePairs": 0,
+        "viewPairs": 0
+      }
     }
   },
   "posts": [
@@ -102,6 +118,16 @@
       "comment": 0,
       "share": 0,
       "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4061794312429630327",
+      "link": "https://www.threads.com/@jinie.936/post/DheZGgnEfN3",
+      "publishedAt": "2026-12-28T02:07:16.000Z",
+      "like": 35,
+      "comment": 0,
+      "share": 1,
+      "view": 292
     },
     {
       "platform": "weibo",
@@ -214,6 +240,36 @@
       "view": null
     },
     {
+      "platform": "threads",
+      "id": "4061434266243796582",
+      "link": "https://www.threads.com/@anonymous_cat2589/post/DhdHPJeD45m",
+      "publishedAt": "2026-12-27T14:11:55.000Z",
+      "like": 34,
+      "comment": 3,
+      "share": 0,
+      "view": 494
+    },
+    {
+      "platform": "threads",
+      "id": "4061431311013317867",
+      "link": "https://www.threads.com/@jinie.936/post/DhdGkJMmQzr",
+      "publishedAt": "2026-12-27T14:06:02.000Z",
+      "like": 5,
+      "comment": 0,
+      "share": 0,
+      "view": 108
+    },
+    {
+      "platform": "threads",
+      "id": "4061427150900884931",
+      "link": "https://www.threads.com/@bebi_baobei/post/DhdFnmykvXD",
+      "publishedAt": "2026-12-27T13:57:46.000Z",
+      "like": 145,
+      "comment": 14,
+      "share": 1,
+      "view": 1135
+    },
+    {
       "platform": "weibo",
       "id": "5380838632194909",
       "link": "https://weibo.com/9141386898/RxUYT9cZL",
@@ -252,6 +308,16 @@
       "comment": 3,
       "share": 1,
       "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4061349182169916799",
+      "link": "https://www.threads.com/@gocnhocuachichang/post/Dhcz5AwD6V_",
+      "publishedAt": "2026-12-27T11:22:52.000Z",
+      "like": 23,
+      "comment": 0,
+      "share": 0,
+      "view": 124
     },
     {
       "platform": "tiktok",
@@ -324,6 +390,16 @@
       "view": null
     },
     {
+      "platform": "threads",
+      "id": "4061226546089818265",
+      "link": "https://www.threads.com/@jinie.936/post/DhcYAbAEfiZ",
+      "publishedAt": "2026-12-27T07:20:09.000Z",
+      "like": 106,
+      "comment": 1,
+      "share": 2,
+      "view": 996
+    },
+    {
       "platform": "weibo",
       "id": "5380757426014962",
       "link": "https://weibo.com/1289338185/RxSRUpeLw",
@@ -352,6 +428,16 @@
       "comment": 3,
       "share": null,
       "view": 1794
+    },
+    {
+      "platform": "threads",
+      "id": "4061200612734521567",
+      "link": "https://www.threads.com/@anonymous_cat2589/post/DhcSHCro9Df",
+      "publishedAt": "2026-12-27T06:27:41.000Z",
+      "like": 95,
+      "comment": 1,
+      "share": 4,
+      "view": 679
     },
     {
       "platform": "weibo",
@@ -532,6 +618,36 @@
       "comment": 15,
       "share": 6,
       "view": 8893
+    },
+    {
+      "platform": "threads",
+      "id": "4060668508211625890",
+      "link": "https://www.threads.com/@jinie.936/post/DhaZH5ukb-i",
+      "publishedAt": "2026-12-26T12:50:29.000Z",
+      "like": 17,
+      "comment": 0,
+      "share": 1,
+      "view": 277
+    },
+    {
+      "platform": "threads",
+      "id": "4060656179725967345",
+      "link": "https://www.threads.com/@gocnhocuachichang/post/DhaWUf7j5_x",
+      "publishedAt": "2026-12-26T12:26:00.000Z",
+      "like": 58,
+      "comment": 0,
+      "share": 0,
+      "view": 457
+    },
+    {
+      "platform": "threads",
+      "id": "4060571085753538998",
+      "link": "https://www.threads.com/@gocnhocuachichang/post/DhaC-N_j9m2",
+      "publishedAt": "2026-12-26T09:36:56.000Z",
+      "like": 203,
+      "comment": 11,
+      "share": 9,
+      "view": 2256
     },
     {
       "platform": "youtube",
