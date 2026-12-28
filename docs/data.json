@@ -1,11 +1,467 @@
 {
   "schemaVersion": 1,
-  "updatedAt": null,
+  "updatedAt": "2026-12-28T05:02:54.509Z",
   "budget": {
-    "month": null,
-    "reservedUsd": 0,
+    "month": "2026-12",
+    "reservedUsd": 0.3,
     "monthlyBudgetUsd": 4.8
   },
-  "platforms": {},
-  "posts": []
+  "platforms": {
+    "facebook": {
+      "enabled": true,
+      "status": "error",
+      "message": "Không có dòng hợp lệ; kiểm tra schema",
+      "lastAttemptAt": "2026-12-28T05:01:28.153Z",
+      "lastSuccessAt": null,
+      "scanned": 0,
+      "added": 0
+    },
+    "tiktok": {
+      "enabled": true,
+      "status": "error",
+      "message": "Actor kết thúc: FAILED",
+      "lastAttemptAt": "2026-12-28T05:01:39.452Z",
+      "lastSuccessAt": null,
+      "scanned": 0,
+      "added": 0
+    },
+    "threads": {
+      "enabled": true,
+      "status": "warning",
+      "message": "Quét 10 bài · 10 bài mới · 1 dòng bỏ qua",
+      "lastAttemptAt": "2026-12-28T05:01:45.274Z",
+      "lastSuccessAt": "2026-12-28T05:02:06.405Z",
+      "scanned": 10,
+      "added": 10
+    },
+    "weibo": {
+      "enabled": true,
+      "status": "success",
+      "message": "Quét 10 bài · 10 bài mới",
+      "lastAttemptAt": "2026-12-28T05:02:06.420Z",
+      "lastSuccessAt": "2026-12-28T05:02:12.355Z",
+      "scanned": 10,
+      "added": 10
+    },
+    "xiaohongshu": {
+      "enabled": true,
+      "status": "success",
+      "message": "Quét 20 bài · 20 bài mới",
+      "lastAttemptAt": "2026-12-28T05:02:12.356Z",
+      "lastSuccessAt": "2026-12-28T05:02:28.393Z",
+      "scanned": 20,
+      "added": 20
+    },
+    "youtube": {
+      "enabled": true,
+      "status": "error",
+      "message": "Actor kết thúc: FAILED",
+      "lastAttemptAt": "2026-12-28T05:02:28.394Z",
+      "lastSuccessAt": null,
+      "scanned": 0,
+      "added": 0
+    }
+  },
+  "posts": [
+    {
+      "platform": "xiaohongshu",
+      "id": "6b31ec50000000000a03cc0c",
+      "link": "https://www.xiaohongshu.com/explore/6b31ec50000000000a03cc0c?xsec_token=YB03HPc7oc9sC6PRqEdSHDYoS5LYZ_WgZB1LW2gdVnr3o%3D",
+      "publishedAt": "2026-12-28T04:57:52.000Z",
+      "like": 2,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b31df17000000000901da75",
+      "link": "https://www.xiaohongshu.com/explore/6b31df170000000209015f4f?xsec_token=YB03HPc7oc9sC6PRqEdSHDYvy0vjYolVXsDlr4xNtkkfc%3D",
+      "publishedAt": "2026-12-28T04:01:27.000Z",
+      "like": 31,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b31cfb7000000001203d2a6",
+      "link": "https://www.xiaohongshu.com/explore/6b31cfb7000000021203579c?xsec_token=YB03HPc7oc9sC6PRqEdSHDYtvvapAwc7mXQGdY6XjraRE%3D",
+      "publishedAt": "2026-12-28T02:55:51.000Z",
+      "like": 31,
+      "comment": 0,
+      "share": 1,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b31cef9000000000d005d58",
+      "link": "https://www.xiaohongshu.com/explore/6b31cef9000000000d005d58?xsec_token=YB03HPc7oc9sC6PRqEdSHDYrRvSDC069HwuX28FLgWbGU%3D",
+      "publishedAt": "2026-12-28T02:52:41.000Z",
+      "like": 0,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5381040245833863",
+      "link": "https://weibo.com/9196031642/Ry0e4otEz",
+      "publishedAt": "2026-12-28T02:03:51.000Z",
+      "like": 16,
+      "comment": 3,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b3165db000000001203f803",
+      "link": "https://www.xiaohongshu.com/explore/6b3165db000000001203f803?xsec_token=YB03HPc7oc9sC6PRqEdSHDYgLXD1YunMd2jOO3p3lcnKM%3D",
+      "publishedAt": "2026-12-28T00:00:44.000Z",
+      "like": 37,
+      "comment": 7,
+      "share": 1,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5381001505407022",
+      "link": "https://weibo.com/9018777111/RxZdAmGC2",
+      "publishedAt": "2026-12-27T23:29:55.000Z",
+      "like": 0,
+      "comment": 1,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380999361855491",
+      "link": "https://weibo.com/8334487213/RxZa87MHh",
+      "publishedAt": "2026-12-27T23:21:24.000Z",
+      "like": 0,
+      "comment": 1,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380958320591161",
+      "link": "https://weibo.com/5146826405/RxY5W2tMR",
+      "publishedAt": "2026-12-27T20:38:20.000Z",
+      "like": 1,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b3131dc0000000013006546",
+      "link": "https://www.xiaohongshu.com/explore/6b3131dc000000021300e07c?xsec_token=YB03HPc7oc9sC6PRqEdSHDYi0pdWbj9PVD5vgl2Yc49mk%3D",
+      "publishedAt": "2026-12-27T15:42:20.000Z",
+      "like": 15,
+      "comment": 2,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b312e67000000000f02acec",
+      "link": "https://www.xiaohongshu.com/explore/6b312e67000000000f02acec?xsec_token=YB03HPc7oc9sC6PRqEdSHDYmbaJ7Tsoo28u1v7J0n0QFc%3D",
+      "publishedAt": "2026-12-27T15:27:35.000Z",
+      "like": 46,
+      "comment": 0,
+      "share": 1,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380870678249595",
+      "link": "https://weibo.com/7848904370/RxVOzyC5Z",
+      "publishedAt": "2026-12-27T14:50:03.000Z",
+      "like": 48,
+      "comment": 2,
+      "share": 1,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b3124ba000000000e002728",
+      "link": "https://www.xiaohongshu.com/explore/6b3124ba000000020e00a212?xsec_token=YB03HPc7oc9sC6PRqEdSHDYrvll0WV9SeBbhYq8IZ0SrQ%3D",
+      "publishedAt": "2026-12-27T14:46:18.000Z",
+      "like": 39,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b31234e000000000d03266b",
+      "link": "https://www.xiaohongshu.com/explore/6b31234e000000020d03a351?xsec_token=YB03HPc7oc9sC6PRqEdSHDYs1lLXk6f3sjcYcBnfJwkmk%3D",
+      "publishedAt": "2026-12-27T14:40:14.000Z",
+      "like": 149,
+      "comment": 4,
+      "share": 10,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380838632194909",
+      "link": "https://weibo.com/9141386898/RxUYT9cZL",
+      "publishedAt": "2026-12-27T12:42:43.000Z",
+      "like": 107,
+      "comment": 4,
+      "share": 1,
+      "view": 5509
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b310381000000002a0070e5",
+      "link": "https://www.xiaohongshu.com/explore/6b310381000000002a0070e5?xsec_token=YB03HPc7oc9sC6PRqEdSHDYjk7-cHsuR1Zr7naz_VCW88%3D",
+      "publishedAt": "2026-12-27T12:24:33.000Z",
+      "like": 57,
+      "comment": 3,
+      "share": 1,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b30e07f000000000901e1c7",
+      "link": "https://www.xiaohongshu.com/explore/6b30e07f000000000901e1c7?xsec_token=YBVMRcK7uzzQwQknrkzFopEae8BVLwmM1ypd87bUcWKBk%3D",
+      "publishedAt": "2026-12-27T09:55:11.000Z",
+      "like": 93,
+      "comment": 4,
+      "share": 4,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380792633265176",
+      "link": "https://weibo.com/1289338185/RxTMHdHq8",
+      "publishedAt": "2026-12-27T09:39:57.000Z",
+      "like": 2186,
+      "comment": 492,
+      "share": 259,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b30cb6c00000000140189a3",
+      "link": "https://www.xiaohongshu.com/explore/6b30cb6c0000000214010c99?xsec_token=YBVMRcK7uzzQwQknrkzFopEUaFC4-SmZ5JSrqA5ATEkyo%3D",
+      "publishedAt": "2026-12-27T08:25:16.000Z",
+      "like": 0,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b30bff100000000150251d2",
+      "link": "https://www.xiaohongshu.com/explore/6b30bff100000000150251d2?xsec_token=YBVMRcK7uzzQwQknrkzFopESvBgTJVahRYehGQSpmve5M%3D",
+      "publishedAt": "2026-12-27T07:36:17.000Z",
+      "like": 42,
+      "comment": 1,
+      "share": 3,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b30bceb000000002a00f479",
+      "link": "https://www.xiaohongshu.com/explore/6b30bceb000000002a00f479?xsec_token=YBVMRcK7uzzQwQknrkzFopEY6TCkzb8JPFwv-eORf2VYA%3D",
+      "publishedAt": "2026-12-27T07:23:23.000Z",
+      "like": 73,
+      "comment": 0,
+      "share": 2,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380757426014962",
+      "link": "https://weibo.com/1289338185/RxSRUpeLw",
+      "publishedAt": "2026-12-27T07:20:03.000Z",
+      "like": 9479,
+      "comment": 534,
+      "share": 774,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b30b28e0000000029011c85",
+      "link": "https://www.xiaohongshu.com/explore/6b30b28e00000002290199bf?xsec_token=YBVMRcK7uzzQwQknrkzFopEURypHC1oWwR_drN9Ald16c%3D",
+      "publishedAt": "2026-12-27T06:39:10.000Z",
+      "like": 60,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380740649060645",
+      "link": "https://weibo.com/7848904370/RxSqQC15r",
+      "publishedAt": "2026-12-27T06:13:23.000Z",
+      "like": 157,
+      "comment": 13,
+      "share": 2,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5380738226585866",
+      "link": "https://weibo.com/1547279062/RxSmWrDhE",
+      "publishedAt": "2026-12-27T06:03:44.000Z",
+      "like": 289,
+      "comment": 38,
+      "share": 8,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b308ce500000000060268ed",
+      "link": "https://www.xiaohongshu.com/explore/6b308ce500000000060268ed?xsec_token=YBVMRcK7uzzQwQknrkzFopEaWME-lwPsnpH8rI1NdDVic%3D",
+      "publishedAt": "2026-12-27T03:58:29.000Z",
+      "like": 54,
+      "comment": 6,
+      "share": 2,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b30840700000000160084b6",
+      "link": "https://www.xiaohongshu.com/explore/6b30840700000000160084b6?xsec_token=YBVMRcK7uzzQwQknrkzFopEepcQP4d7TkWj7fy4tl_6uo%3D",
+      "publishedAt": "2026-12-27T03:20:39.000Z",
+      "like": 47,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b307c75000000001203cb2b",
+      "link": "https://www.xiaohongshu.com/explore/6b307c75000000001203cb2b?xsec_token=YBVMRcK7uzzQwQknrkzFopEW5-lUAzTrDWcqC_oZ081KA%3D",
+      "publishedAt": "2026-12-27T02:48:21.000Z",
+      "like": 140,
+      "comment": 1,
+      "share": 4,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b3072df000000000401a0bd",
+      "link": "https://www.xiaohongshu.com/explore/6b3072df000000000401a0bd?xsec_token=YBVMRcK7uzzQwQknrkzFopEYcyjqWzeWJeaR-5ey3sBc0%3D",
+      "publishedAt": "2026-12-27T02:07:27.000Z",
+      "like": 60,
+      "comment": 15,
+      "share": 4,
+      "view": null
+    },
+    {
+      "platform": "xiaohongshu",
+      "id": "6b306dd2000000001201da2a",
+      "link": "https://www.xiaohongshu.com/explore/6b306dd20000000212015f10?xsec_token=YBVMRcK7uzzQwQknrkzFopEdZ4iyMM6TzRGHOOjApe6u8%3D",
+      "publishedAt": "2026-12-27T01:45:54.000Z",
+      "like": 6,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4057022758860839908",
+      "link": "https://www.threads.com/@jinie.936/post/DhNcLRDk1vk",
+      "publishedAt": "2026-12-21T12:07:26.000Z",
+      "like": 97,
+      "comment": 0,
+      "share": 2,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4056475158886087075",
+      "link": "https://www.threads.com/@jinie.936/post/DhLfqo1mfmj",
+      "publishedAt": "2026-12-20T17:59:03.000Z",
+      "like": 272,
+      "comment": 6,
+      "share": 12,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4054725426387488329",
+      "link": "https://www.threads.com/@_lavotoithoi_/post/DhFR0rdkg5J",
+      "publishedAt": "2026-12-18T08:02:39.000Z",
+      "like": 3429,
+      "comment": 2,
+      "share": 2,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4052736919905305137",
+      "link": "https://www.threads.com/@jinie.936/post/Dg-NsGfEQIx",
+      "publishedAt": "2026-12-15T14:11:50.000Z",
+      "like": 104,
+      "comment": 1,
+      "share": 4,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4051219776277775368",
+      "link": "https://www.threads.com/@gocnhocuachichang/post/Dg40uwYEwQI",
+      "publishedAt": "2026-12-13T11:57:59.000Z",
+      "like": 98,
+      "comment": 0,
+      "share": 5,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4045588254392839659",
+      "link": "https://www.threads.com/@gocnhocuachichang/post/Dgk0RU6k-3r",
+      "publishedAt": "2026-12-05T17:32:36.000Z",
+      "like": 92,
+      "comment": 0,
+      "share": 1,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "3994798624827421224",
+      "link": "https://www.threads.com/@tn_ponny/post/DdwYC8WDrIo",
+      "publishedAt": "2026-09-26T15:39:12.000Z",
+      "like": 58,
+      "comment": 0,
+      "share": 2,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "3994784318760996736",
+      "link": "https://www.threads.com/@flaneur271/post/DdwUywyDM-A",
+      "publishedAt": "2026-09-26T15:11:55.000Z",
+      "like": 61,
+      "comment": 1,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "3977361019118979990",
+      "link": "https://www.threads.com/@chiniuoi_9610/post/DcybMYgEouW",
+      "publishedAt": "2026-09-02T14:13:23.000Z",
+      "like": 359,
+      "comment": 8,
+      "share": 11,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "3932771268395396700",
+      "link": "https://www.threads.com/@bee_xiaotang/post/DaUAqHDke5c",
+      "publishedAt": "2026-07-03T01:43:04.000Z",
+      "like": 182,
+      "comment": 0,
+      "share": 3,
+      "view": null
+    }
+  ]
 }
