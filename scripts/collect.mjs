@@ -44,7 +44,7 @@ export function normalize(p,r){
   switch(p){
     case 'facebook':a=[r.postId??r.id,r.url??r.permalink_url??r.canonical_uri_with_fallback,r.date??r.time,r.likesCount??r.likes,r.commentsCount,r.sharesCount,r.viewsCount??r.play_count];break;
     case 'tiktok':a=[r.id,r.webVideoUrl,r.createTimeISO??r.createTime,r.diggCount,r.commentCount,r.shareCount,r.playCount];break;
-    case 'threads':if(r.isReply===true)return null;a=[r.postId??r.postCode,r.url,r.createdAt??r.timestamp,r.likeCount,r.replyCount,r.shareCount??r.repostCount,r.viewCount];break;
+    case 'threads':if(r.isReply===true||r.type==='reply')return null;a=[r.postId??r.postCode,r.postUrl??r.url,r.createdAt??r.timestamp,r.likeCount,r.replyCount,r.shareCount??r.repostCount,r.viewCount];break;
     case 'weibo':if(r.kind&&r.kind!=='post')return null;a=[r.id,r.url,r.published_at,r.metrics?.likes,r.metrics?.comments,r.metrics?.reposts,r.metrics?.views];break;
     case 'xiaohongshu':if(r.kind&&r.kind!=='note')return null;a=[r.id,r.url,r.published_at,r.metrics?.likes,r.metrics?.comments,r.metrics?.shares,r.metrics?.views];break;
     case 'youtube':a=[r.id,r.url,r.date,r.likes,r.commentsCount,null,r.viewCount];break;
@@ -60,17 +60,30 @@ export function makeInput(p,terms,n){
   switch(p){
     case 'facebook':return {keywordList:tags,resultsLimit:each};
     case 'tiktok':return {hashtags:tags,resultsPerPage:each,shouldDownloadVideos:false,shouldDownloadCovers:false};
-    case 'threads':return {keywords:terms,searchTypes:['top'],maxItemsPerKeyword:each,maxItems:n,sortBy:'newest',onlyNew:false,includeReplies:false};
+    case 'threads':return {keywords:terms,maxPosts:each,sortBy:'recent',searchType:'posts',exactMatch:true,onlyNewPosts:false,includeReplies:false,includeParentPost:false,includeAuthorDetails:false,includeViews:true};
     case 'weibo':if(each<10)throw Error('Weibo cần ít nhất 10 bài/từ khóa');return {searchQueries:terms,maxPostsPerQuery:each,hotSearch:false};
     case 'xiaohongshu':if(each<20)throw Error('Xiaohongshu cần ít nhất 20 bài/từ khóa');return {searchQueries:terms,maxNotesPerQuery:each,sort:'latest',fullText:false};
     case 'youtube':return {searchQueries:terms,maxResults:Math.ceil(each*.7),maxResultsShorts:Math.floor(each*.3),maxResultStreams:0,transcriptionAndSubtitle:'NONE'};
     default:throw Error('Nền tảng chưa hỗ trợ');
   }
 }
+export function postKey(p){
+  // Threads actors may use numeric IDs or shortcodes for the same post.
+  const code=p.platform==='threads'?new URL(p.link).pathname.match(/\/post\/([^/]+)/)?.[1]:null;
+  return p.platform+':'+(code??p.id);
+}
 export function merge(store,p){
-  const k=p.platform+':'+p.id,old=store.get(k);
-  store.set(k,old?{...old,...Object.fromEntries(Object.entries(p).filter(([,v])=>v!==null))}:p);
+  const k=postKey(p),old=store.get(k);
+  store.set(k,old?{...old,...Object.fromEntries(Object.entries(p).filter(([,v])=>v!==null)),id:old.id}:p);
   return !old;
+}
+// The ledger records net changes only for metrics known both before and after a rescan.
+export function recordObservation(ledger,prior,post){
+  ledger.observations++;
+  if(!prior){ledger.newPosts++;return;}
+  for(const f of fields)if(Number.isSafeInteger(prior[f])&&Number.isSafeInteger(post[f])){
+    ledger[f]+=post[f]-prior[f];ledger[f+'Pairs']++;
+  }
 }
 export function pricingLimit(price,n,cap){
   if(!price)throw Error('Không xác minh được mô hình tính phí');
@@ -88,7 +101,7 @@ export function pricingLimit(price,n,cap){
   throw Error('Mô hình tính phí không phù hợp ngân sách');
 }
 function actorPath(a){
-  if(typeof a!=='string'||!/^[\w-]+\/[\w-]+$/.test(a))throw Error('Tên Actor không hợp lệ');
+  if(typeof a!=='string'||!/^[\w.-]+\/[\w-]+$/.test(a))throw Error('Tên Actor không hợp lệ');
   return '/acts/'+encodeURIComponent(a.replace('/','~'));
 }
 async function api(path,options={}){
@@ -132,12 +145,14 @@ export async function collect(){
   const month=monthVN(),unit=Math.ceil(cap*10000),max=Math.floor(budget*10000);
   let reserve=prev.budget?.month===month?Math.round(Number(prev.budget.reservedUsd)*10000):0;
   if(!Number.isSafeInteger(reserve)||reserve<0)throw Error('Ngân sách cũ không hợp lệ');
-  const store=new Map(),statuses={...prev.platforms};
+  const store=new Map(),statuses={...prev.platforms},monthlyChanges=prev.monthlyChanges??{};
+  const selected=process.env.COLLECT_PLATFORM??'all';
+  if(selected!=='all'&&!platforms.includes(selected))throw Error('Nền tảng chọn không hợp lệ');
   for(const p of prev.posts??[]){if(platforms.includes(p.platform)){const cleanPost=clean(p.platform,p);if(cleanPost)merge(store,cleanPost);}}
-  const result=()=>({schemaVersion:1,updatedAt:now(),budget:{month,reservedUsd:reserve/10000,monthlyBudgetUsd:budget},platforms:statuses,posts:[...store.values()].sort((a,b)=>(b.publishedAt??'').localeCompare(a.publishedAt??'')||a.id.localeCompare(b.id))});
+  const result=()=>({schemaVersion:1,updatedAt:now(),budget:{month,reservedUsd:reserve/10000,monthlyBudgetUsd:budget},platforms:statuses,monthlyChanges,posts:[...store.values()].sort((a,b)=>(b.publishedAt??'').localeCompare(a.publishedAt??'')||a.id.localeCompare(b.id))});
   for(const p of platforms){
     const s=c.platforms?.[p],old=statuses[p];
-    if(process.env.RETRY_FAILED_ONLY==='true'&&old?.status!=='error'){if(old)statuses[p]={...old,added:0};continue;}
+    if((selected!=='all'&&selected!==p)||(process.env.RETRY_FAILED_ONLY==='true'&&selected==='all'&&old?.status!=='error')){if(old)statuses[p]={...old,added:0};continue;}
     const st={enabled:s?.enabled===true,status:'pending',message:'',lastAttemptAt:now(),lastSuccessAt:old?.lastSuccessAt??null,scanned:0,added:0};
     statuses[p]=st;
     try{
@@ -155,11 +170,12 @@ export async function collect(){
       for(const r of rows){
         const post=normalize(p,r);
         if(!post){invalid++;continue;}
-        if(unique.size<pr.limit||unique.has(post.id))unique.set(post.id,post);
+        const k=postKey(post);if(unique.size<pr.limit||unique.has(k))unique.set(k,post);
       }
       st.scanned=unique.size;
-      for(const post of unique.values())if(merge(store,post))st.added++;
-      st.status=unique.size?invalid?'warning':'success':rows.length?'error':'warning';
+      const ledger=(monthlyChanges[month]??={})[p]??={newPosts:0,observations:0,like:0,comment:0,share:0,view:0,likePairs:0,commentPairs:0,sharePairs:0,viewPairs:0};
+      for(const post of unique.values()){const prior=store.get(postKey(post));recordObservation(ledger,prior,post);if(merge(store,post))st.added++;}
+      st.status=unique.size?invalid>unique.size?'warning':'success':rows.length?'error':'warning';
       st.message=unique.size?'Quét '+unique.size+' bài · '+st.added+' bài mới'+(invalid?' · '+invalid+' dòng bỏ qua':''):rows.length?'Không có dòng hợp lệ; kiểm tra schema':'Không có kết quả trả về';
       if(unique.size||!rows.length)st.lastSuccessAt=now();
     }catch(e){st.status='error';st.message=e instanceof Error?e.message:'Lỗi chưa xác định';}

@@ -12,10 +12,12 @@
 <div class="head"><div class="brand"><div class="mark">TP</div><div><strong>TRANG PHÁP</strong><div class="sub">Social Media Tracker · 庄法</div></div></div><div class="actions"><button id="refresh">Làm mới dữ liệu</button><button id="theme" aria-pressed="false">Giao diện tối</button></div></div>
 <section class="hero"><div class="eyebrow">FACEBOOK · TIKTOK · THREADS · WEIBO · XIAOHONGSHU · YOUTUBE</div><h1>Thống kê truyền thông</h1><p>Theo dõi bài đăng và tương tác liên quan đến Trang Pháp trên 6 nền tảng mạng xã hội.</p><small id="updated">Chưa có lần thu thập</small></section>
 <div class="notice" id="notice" role="status" aria-live="polite">Đang tải dữ liệu…</div>
-<div class="filter"><div><label for="platformFilter">Nền tảng</label><select id="platformFilter"><option value="all">Tất cả nền tảng</option></select></div><div class="sub">Múi giờ Việt Nam · UTC+7</div></div>
-<div class="stats" aria-label="Tổng quan"><div class="tile"><span>Bài đăng duy nhất</span><strong id="posts">—</strong><span>Tích lũy qua các lần quét</span></div><div class="tile"><span>Tổng tương tác</span><strong id="engagement">—</strong><span>Like + bình luận + chia sẻ</span></div><div class="tile"><span>Lượt xem</span><strong id="views">—</strong><span>Chỉ các bài có số liệu</span></div><div class="tile"><span>Bài mới lần quét gần nhất</span><strong id="new">—</strong><span>Không bao gồm bài trùng</span></div></div>
-<section class="section"><header><div><h2>Tổng quan nền tảng</h2><div class="sub">Số liệu tích lũy và trạng thái thu thập gần nhất</div></div></header><div id="platformCards" class="platforms"></div></section>
-<section class="section"><header><div><h2>Bài đăng theo ngày</h2><div class="sub">Tính theo ngày đăng, không phải ngày quét</div></div><select id="range" aria-label="Khoảng thời gian"><option value="7">7 ngày</option><option value="30" selected>30 ngày</option><option value="90">90 ngày</option></select></header><div class="scroll" tabindex="0" aria-label="Biểu đồ bài đăng, cuộn ngang"><div id="chart" class="chart"></div></div><p id="chartNote" class="note"></p></section>
+<div class="filter"><div><label for="platformFilter">Nền tảng</label><select id="platformFilter"><option value="all">Tất cả nền tảng</option></select></div><div><label for="monthFilter">Tháng đăng</label><select id="monthFilter"><option value="all">Toàn thời gian</option></select></div><div class="sub">Múi giờ Việt Nam · UTC+7</div></div>
+<div class="stats" aria-label="Tổng quan"><div class="tile"><span>Bài đăng duy nhất</span><strong id="posts">—</strong><span id="scopeNote">Tích lũy qua các lần quét</span></div><div class="tile"><span>Tổng tương tác</span><strong id="engagement">—</strong><span>Like + bình luận + chia sẻ</span></div><div class="tile"><span>Lượt xem</span><strong id="views">—</strong><span>Chỉ các bài có số liệu</span></div><div class="tile"><span>Bài có lượt xem</span><strong id="new">—</strong><span>Không tính chỉ số thiếu</span></div></div>
+<section class="section"><header><div><h2>Tổng quan nền tảng</h2><div class="sub">Tổng chỉ số hiện biết của bài trong khoảng chọn · trạng thái quét gần nhất</div></div></header><div id="platformCards" class="platforms"></div></section>
+<section class="section"><header><div><h2 id="chartTitle">Bài đăng theo ngày</h2><div class="sub">Tính theo ngày đăng, không phải ngày quét</div></div><select id="range" aria-label="Khoảng thời gian"><option value="7">7 ngày</option><option value="30" selected>30 ngày</option><option value="90">90 ngày</option></select></header><div class="scroll" tabindex="0" aria-label="Biểu đồ bài đăng, cuộn ngang"><div id="chart" class="chart"></div></div><p id="chartNote" class="note"></p></section>
+<section class="section"><header><div><h2>Tổng hợp theo tháng đăng</h2><div class="sub">Tổng hiện biết của các bài đăng trong từng tháng · bộ lọc nền tảng có hiệu lực</div></div><select id="monthlyMetric" aria-label="Chỉ số biểu đồ tháng"><option value="posts">Số bài</option><option value="eng">Tương tác</option><option value="view">Lượt xem</option></select></header><div class="scroll" tabindex="0" aria-label="Biểu đồ theo tháng"><div id="monthlyChart" class="chart"></div></div><div class="tablebox" tabindex="0" aria-label="Bảng tổng hợp theo tháng"><table><thead><tr><th>Tháng đăng</th><th>Số bài</th><th>Like</th><th>Bình luận</th><th>Chia sẻ</th><th>Tương tác</th><th>Lượt xem</th><th>Bài có lượt xem</th></tr></thead><tbody id="monthlyTable"></tbody></table></div><p id="monthlyNote" class="note"></p></section>
+<section class="section"><header><div><h2>Biến động ghi nhận theo tháng quét</h2><div class="sub">So sánh chỉ số của cùng bài giữa hai lần quét, không cộng số liệu bài mới vào mức tăng</div></div><label>Tháng quét <select id="changeMonth"></select></label></header><div class="tablebox" tabindex="0" aria-label="Bảng biến động theo nền tảng"><table><thead><tr><th>Nền tảng</th><th>Bài mới phát hiện</th><th>Lần quan sát bài</th><th>Δ Like</th><th>Δ Bình luận</th><th>Δ Chia sẻ</th><th>Δ Lượt xem</th></tr></thead><tbody id="changeTable"></tbody></table></div><p class="note">—: chưa có hai lần đo hợp lệ. Biến động tính từ khi tính năng được bật, ghi vào tháng quét; không thể xác định chính xác ngày phát sinh tương tác giữa hai lần đo hoặc phục hồi tăng trưởng cũ.</p></section>
 <section class="section"><header><div><h2>Top 10 bài tương tác cao</h2><div class="sub">Xếp hạng theo tổng lượt thích, bình luận, chia sẻ quan sát được</div></div></header><div class="tablebox" tabindex="0" aria-label="Bảng top 10, cuộn ngang"><table><thead><tr><th>Hạng</th><th>Nền tảng</th><th>Ngày đăng</th><th>Like</th><th>Bình luận</th><th>Chia sẻ</th><th>Lượt xem</th><th>Tương tác</th><th>Bài đăng</th></tr></thead><tbody id="top"></tbody></table></div><p class="note">—: chỉ số không được cung cấp. Tổng tương tác có thể thiếu một hoặc nhiều chỉ số, không cộng lượt xem.</p></section>
 <section class="section"><header><div><h2>Ngân sách dự phòng</h2><div class="sub">Giới hạn nội bộ theo tháng dương lịch</div></div></header><div class="budgetrow"><span>Đã dành trước</span><b id="budget">—</b></div><div class="progress" role="progressbar" aria-label="Ngân sách dự phòng đã sử dụng" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress"><span id="progressFill"></span></div><p class="note">Không phải chi phí thực tế. Kiểm tra Billing Apify để biết credit còn lại.</p></section>
 <footer>Trang Pháp · 庄法 — Số quét được, không phải toàn bộ số liệu mạng xã hội.</footer>
@@ -34,23 +36,58 @@ const sum=(list)=>{const valid=list.filter(number);return valid.length?valid.red
 const metric=(posts,k)=>sum(posts.map(p=>p[k]));
 const eng=p=>sum([p.like,p.comment,p.share]);
 const notice=(msg='',type='')=>{$('notice').className='notice '+type;$('notice').textContent=(msg?msg+' ':'')+'Đây là số liệu từ các bài quét được, không phải toàn bộ số liệu của nền tảng.';};
-const filtered=()=>data.posts.filter(p=>info[p.platform]&&($('platformFilter').value==='all'||$('platformFilter').value===p.platform));
+const platformRows=()=>data.posts.filter(p=>info[p.platform]&&($('platformFilter').value==='all'||$('platformFilter').value===p.platform));
+const postMonth=p=>day(p.publishedAt)?.slice(0,7)??'unknown';
+const filtered=()=>platformRows().filter(p=>$('monthFilter').value==='all'||postMonth(p)===$('monthFilter').value);
+const monthLabel=m=>m==='unknown'?'Chưa rõ ngày':m.slice(5)+'/'+m.slice(0,4);
+function monthOptions(){
+ const current=day(Date.now()).slice(0,7),m=$('monthFilter'),old=m.value;
+ const options=[...new Set([current,...data.posts.map(postMonth).filter(x=>x!=='unknown')])].sort().reverse();
+ m.replaceChildren(node('option','','Toàn thời gian'));m.firstChild.value='all';
+ for(const k of [...options,'unknown']){const o=node('option','',monthLabel(k));o.value=k;m.append(o);}
+ m.value=[...m.options].some(o=>o.value===old)?old:'all';
+ const c=$('changeMonth'),prior=c.value;
+ c.replaceChildren();for(const k of [...new Set([current,...Object.keys(data.monthlyChanges??{})])].sort().reverse()){const o=node('option','',monthLabel(k));o.value=k;c.append(o);}
+ if([...c.options].some(o=>o.value===prior))c.value=prior;
+}
+function chartBars(el,series){const max=Math.max(1,...series.map(x=>x[1]??0));el.replaceChildren();
+ for(const [name,v] of series){const col=node('div','barcol'),track=node('div','bartrack'),bar=node('div','bar');bar.style.height=(v==null?0:v/max*84)+'%';if(v==null||v===0)bar.style.visibility='hidden';col.title=name+': '+fmt(v);col.setAttribute('aria-label',col.title);track.append(node('b','',fmt(v)),bar);col.append(track,node('small','',name));el.append(col);}
+}
+function renderMonths(){
+ const all=platformRows(),groups=new Map();for(const p of all){const k=postMonth(p);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(p);}
+ const current=day(Date.now()).slice(0,7);if(!groups.has(current))groups.set(current,[]);
+ const sorted=[...groups.keys()].filter(k=>k!=='unknown').sort();const mode=$('monthlyMetric').value;
+ const value=(rows)=>mode==='posts'?rows.length:mode==='eng'?sum(rows.map(eng)):metric(rows,'view');
+ chartBars($('monthlyChart'),sorted.map(k=>[monthLabel(k),value(groups.get(k))]));
+ $('monthlyTable').replaceChildren();for(const k of [...sorted.reverse(),...(groups.has('unknown')?['unknown']:[])]){
+  const rows=groups.get(k),tr=node('tr');[monthLabel(k),fmt(rows.length),fmt(metric(rows,'like')),fmt(metric(rows,'comment')),fmt(metric(rows,'share')),fmt(sum(rows.map(eng))),fmt(metric(rows,'view')),fmt(rows.filter(p=>number(p.view)).length)+'/'+fmt(rows.length)].forEach(v=>tr.append(node('td','',v)));$('monthlyTable').append(tr);
+ }
+ $('monthlyNote').textContent='Số liệu là giá trị hiện biết của bài đăng tháng đó, không phải lượt phát sinh trong tháng. '+(groups.get('unknown')?.length??0)+' bài chưa rõ ngày được giữ riêng.';
+}
+function renderChanges(){
+ const month=$('changeMonth').value,records=data.monthlyChanges?.[month]??{},selection=$('platformFilter').value;
+ const rows=Object.keys(info).filter(k=>selection==='all'||k===selection);
+ const signed=v=>typeof v==='number'&&Number.isFinite(v)?(v>0?'+':'')+v.toLocaleString('vi-VN'):'—';
+ const val=(ls,f)=>ls.some(r=>(r?.[f+'Pairs']??0)>0)?ls.reduce((s,r)=>s+(r?.[f]??0),0):null;
+ const add=(name,ls)=>{const tr=node('tr');[name,ls.some(Boolean)?fmt(ls.reduce((s,r)=>s+(r?.newPosts??0),0)):'—',ls.some(Boolean)?fmt(ls.reduce((s,r)=>s+(r?.observations??0),0)):'—',...['like','comment','share','view'].map(f=>signed(val(ls,f)))].forEach(v=>tr.append(node('td','',v)));$('changeTable').append(tr);};
+ $('changeTable').replaceChildren();for(const k of rows)add(info[k][0],[records[k]]);if(rows.length>1)add('Tổng',rows.map(k=>records[k]));
+}
 function render(){
  const rows=filtered(),selection=$('platformFilter').value;
  $('posts').textContent=fmt(rows.length);$('engagement').textContent=fmt(sum(rows.map(eng)));$('views').textContent=fmt(metric(rows,'view'));
- $('new').textContent=data.updatedAt?fmt(Object.entries(data.platforms).filter(([k])=>selection==='all'||k===selection).reduce((n,[,s])=>n+(number(s.added)?s.added:0),0)):'—';
+ $('new').textContent=fmt(rows.filter(p=>number(p.view)).length);$('scopeNote').textContent=$('monthFilter').value==='all'?'Tích lũy qua các lần quét':monthLabel($('monthFilter').value);
  $('updated').textContent=data.updatedAt?'Cập nhật gần nhất: '+when(data.updatedAt):'Chưa có lần thu thập';
  $('platformCards').replaceChildren();
  for(const [k,[name,icon]] of Object.entries(info)){
   if(selection!=='all'&&selection!==k)continue;
-  const posts=data.posts.filter(p=>p.platform===k),s=data.platforms[k]??{},code=labels[s.status]?s.status:'pending';
+  const posts=rows.filter(p=>p.platform===k),s=data.platforms[k]??{},code=labels[s.status]?s.status:'pending';
   const card=node('article','platform'),head=node('div','phead'),group=node('div');
   group.append(node('div','pname',name),node('div','status '+code,labels[code]));
   head.append(node('div','picon',icon),group);card.append(head);
   const metrics=node('div','metrics');for(const [label,v] of [['Bài đăng',posts.length],['Tương tác',sum(posts.map(eng))],['Lượt xem',metric(posts,'view')],['Like',metric(posts,'like')],['Bình luận',metric(posts,'comment')],['Chia sẻ',metric(posts,'share')]]){const m=node('div');m.append(node('small','',label),node('b','',fmt(v)));metrics.append(m);}
   card.append(metrics,node('div','message '+code,s.message??'Chưa có lần thu thập.'),node('div','message','Thành công gần nhất: '+when(s.lastSuccessAt)));$('platformCards').append(card);
  }
- renderChart(rows);
+ renderChart(rows);renderMonths();renderChanges();
  const top=rows.filter(p=>number(eng(p))).sort((a,b)=>eng(b)-eng(a)).slice(0,10);$('top').replaceChildren();
  if(!top.length){const tr=node('tr'),td=node('td','empty','Chưa có bài đăng với số liệu tương tác.');td.colSpan=9;tr.append(td);$('top').append(tr);}
  top.forEach((p,i)=>{const tr=node('tr');[String(i+1).padStart(2,'0'),info[p.platform][0],day(p.publishedAt)?.split('-').reverse().join('/')??'—',fmt(p.like),fmt(p.comment),fmt(p.share),fmt(p.view),fmt(eng(p))].forEach((v,j)=>tr.append(node('td',j===0?'rank':j===7?'score':'',v)));const td=node('td');try{const url=new URL(p.link);if(url.protocol!=='https:'||url.username||url.password)throw Error();const a=node('a','link','Xem bài ↗');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';td.append(a);}catch{td.textContent='—';}tr.append(td);$('top').append(tr);});
@@ -58,21 +95,22 @@ function render(){
  $('budget').textContent='$'+r.toFixed(2)+' / $'+cap.toFixed(2);$('progressFill').style.width=pct+'%';$('progress').setAttribute('aria-valuenow',Math.round(pct));
 }
 function renderChart(rows=filtered()){
- const n=Number($('range').value),counts=new Map();let unknown=0;
+ const month=$('monthFilter').value,n=Number($('range').value),counts=new Map();let unknown=0;
  for(const p of rows){const d=day(p.publishedAt);if(!d){unknown++;continue;}counts.set(d,(counts.get(d)??0)+1);}
- const series=Array.from({length:n},(_,i)=>{const d=day(Date.now()-(n-i-1)*86400000);return [d,counts.get(d)??0]});
- const max=Math.max(1,...series.map(x=>x[1]));$('chart').replaceChildren();
- for(const [d,c] of series){const col=node('div','barcol'),track=node('div','bartrack'),bar=node('div','bar');bar.style.height=(c/max*84)+'%';col.title=d+': '+fmt(c)+' bài';col.setAttribute('aria-label',col.title);track.append(node('b','',fmt(c)),bar);col.append(track,node('small','',d.slice(8)+'/'+d.slice(5,7)));$('chart').append(col);}
- $('chartNote').textContent=unknown?fmt(unknown)+' bài thiếu ngày đăng, không tính vào biểu đồ. Giá trị 0 chỉ nghĩa là chưa phát hiện bài nào trong ngày.':'Giá trị 0 chỉ nghĩa là chưa phát hiện bài nào trong ngày.';
+ $('range').disabled=month!=='all';$('chartTitle').textContent=month==='all'?'Bài đăng theo ngày':'Bài đăng theo ngày · '+monthLabel(month);
+ let days=[];if(month==='all')days=Array.from({length:n},(_,i)=>day(Date.now()-(n-i-1)*86400000));
+ else if(month!=='unknown'){const [y,m]=month.split('-').map(Number),len=new Date(Date.UTC(y,m,0)).getUTCDate();days=Array.from({length:len},(_,i)=>month+'-'+String(i+1).padStart(2,'0'));}
+ chartBars($('chart'),days.map(d=>[d.slice(8)+'/'+d.slice(5,7),counts.get(d)??0]));
+ $('chartNote').textContent=(unknown?fmt(unknown)+' bài thiếu ngày đăng, không tính vào biểu đồ. ':'')+'Giá trị 0 chỉ nghĩa là chưa phát hiện bài nào trong ngày.';
 }
 const raw='https://raw.githubusercontent.com/estherphantom13-bot/trangphap-social-tracker/main/docs/data.json';
 async function request(url){const r=await fetch(url+'?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(d.schemaVersion!==1||!Array.isArray(d.posts)||!d.platforms)throw Error('Schema');return d;}
-async function refresh(){if(busy)return;busy=true;$('refresh').disabled=true;$('refresh').textContent='Đang tải…';try{const [a,b]=await Promise.allSettled([request(raw),request('./data.json')]);const available=[a,b].filter(x=>x.status==='fulfilled').map(x=>x.value);if(!available.length)throw Error('Không tải được dữ liệu');data=available.sort((x,y)=>(Date.parse(y.updatedAt)||0)-(Date.parse(x.updatedAt)||0))[0];if(a.status==='rejected')notice('Đang xem bản Pages; dữ liệu có thể chưa mới nhất.','warn');else notice();render();}catch{notice('Không tải được dữ liệu. Kiểm tra kết nối hoặc workflow.','error');render();}finally{busy=false;$('refresh').disabled=false;$('refresh').textContent='Làm mới dữ liệu';}}
+async function refresh(){if(busy)return;busy=true;$('refresh').disabled=true;$('refresh').textContent='Đang tải…';try{const [a,b]=await Promise.allSettled([request(raw),request('./data.json')]);const available=[a,b].filter(x=>x.status==='fulfilled').map(x=>x.value);if(!available.length)throw Error('Không tải được dữ liệu');data=available.sort((x,y)=>(Date.parse(y.updatedAt)||0)-(Date.parse(x.updatedAt)||0))[0];monthOptions();if(a.status==='rejected')notice('Đang xem bản Pages; dữ liệu có thể chưa mới nhất.','warn');else notice();render();}catch{notice('Không tải được dữ liệu. Kiểm tra kết nối hoặc workflow.','error');render();}finally{busy=false;$('refresh').disabled=false;$('refresh').textContent='Làm mới dữ liệu';}}
 function theme(v){document.documentElement.dataset.theme=v;$('theme').textContent=v==='dark'?'Giao diện sáng':'Giao diện tối';$('theme').setAttribute('aria-pressed',String(v==='dark'));try{localStorage.setItem('tp-theme',v)}catch{}}
 let saved;try{saved=localStorage.getItem('tp-theme')}catch{}
 theme(saved==='dark'||saved==='light'?saved:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
 for(const [key,[name]] of Object.entries(info)){const opt=node('option','',name);opt.value=key;$('platformFilter').append(opt);}
 $('theme').addEventListener('click',()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
-$('platformFilter').addEventListener('change',render);$('range').addEventListener('change',()=>renderChart());$('refresh').addEventListener('click',refresh);
-render();refresh();setInterval(()=>{if(!document.hidden)refresh()},300000);
+$('platformFilter').addEventListener('change',render);$('monthFilter').addEventListener('change',render);$('monthlyMetric').addEventListener('change',renderMonths);$('changeMonth').addEventListener('change',renderChanges);$('range').addEventListener('change',()=>renderChart());$('refresh').addEventListener('click',refresh);
+monthOptions();render();refresh();setInterval(()=>{if(!document.hidden)refresh()},300000);
 </script></body></html>

@@ -25,7 +25,7 @@
     "threads": {
       "enabled": true,
       "name": "Threads",
-      "actor": "zinin/threads-search-scraper",
+      "actor": "monkey.d.scraping/threads-search-scraper",
       "keywords": [
         "#TrangPhap",
         "庄法"

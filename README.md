@@ -5,7 +5,7 @@ Dashboard tiếng Việt, tone hồng, responsive và dark mode. Thu thập kế
 ## Cài đặt
 1. Repo public, main. Mở Apify Console > Billing, giữ gói Free (5 USD credit, không nâng cấp).
 2. Apify Console > Settings > API & Integrations > Create new token. Không đưa token vào code hoặc chat.
-3. GitHub repo > Settings > Secrets and variables > Actions > New repository secret, tên APIFY_TOKEN, giá trị token. Token riêng hết hạn 29/03/2027 UTC; cần gia hạn hoặc thay token trước ngày đó. Chỉ cấp Read, Run, List runs cho sáu Actor, restricted mode, truy cập kho mặc định của lần chạy và Create cho kho mới (request queue), không cấp quyền đọc/sửa mọi kho có sẵn.
+3. GitHub repo > Settings > Secrets and variables > Actions > New repository secret, tên APIFY_TOKEN, giá trị token. Token riêng hết hạn 29/03/2027 UTC; cần gia hạn hoặc thay token trước ngày đó. Chỉ cấp Read, Run, List runs cho sáu Actor (Threads dùng Actor mới), restricted mode, truy cập kho mặc định của lần chạy và Create cho kho mới (request queue), không cấp quyền đọc/sửa mọi kho có sẵn.
 4. Settings > Pages > Deploy from a branch > main > /docs > Save.
 5. Settings > Actions > General: bảo đảm workflow có quyền contents:write; không dùng PAT nếu không cần.
 6. Actions > Trang Phap Social Tracker > Run workflow > main. Kiểm tra logs và docs/data.json. Workflow push chỉ chạy unit tests, không gọi Apify.
@@ -16,7 +16,7 @@ Dashboard tiếng Việt, tone hồng, responsive và dark mode. Thu thập kế
 |---|---|---|
 | Facebook | TrangPhap | apify/facebook-hashtag-scraper |
 | TikTok | TrangPhap | clockworks/tiktok-hashtag-scraper |
-| Threads | #TrangPhap, 庄法 | zinin/threads-search-scraper |
+| Threads | #TrangPhap, 庄法 | monkey.d.scraping/threads-search-scraper |
 | Weibo | 庄法 | dataxapi/weibo-scraper |
 | Xiaohongshu | 庄法 | dataxapi/xiaohongshu-scraper |
 | YouTube | Trang Pháp | streamers/youtube-scraper |
@@ -36,3 +36,10 @@ Sửa config.json để bật/tắt, đổi keyword hoặc giới hạn. Nếu �
 
 ## Kiểm thử
 Node 22, không có dependency ngoài. Chạy node --test scripts/collect.test.mjs. Unit tests dùng fixture tổng hợp, không gọi API và không đưa số liệu giả vào dashboard.
+
+## Báo cáo tháng
+- Bộ lọc tháng đăng theo UTC+7 áp dụng cho cả sáu nền tảng, thẻ tổng, biểu đồ ngày và top bài. Toàn thời gian vẫn giữ nguyên. Bài không cung cấp ngày đăng được giữ ở nhóm riêng.
+- Bảng/biểu đồ tháng tính theo ngày đăng; tổng tương tác/lượt xem là số hiện biết của những bài đăng tháng đó, không phải tương tác phát sinh đúng trong tháng.
+- monthlyChanges lưu biến động ròng theo tháng quét, chỉ so sánh cùng bài khi cả hai giá trị hợp lệ; không tính lượt xem/like tích lũy của bài mới phát hiện vào mức tăng. Không suy diễn tăng trưởng lịch sử trước khi bật tính năng. Có thể giảm do hiệu chỉnh số liệu nền tảng.
+- Threads mới bật includeViews, giới hạn 10 bài/từ khóa, không yêu cầu chi tiết người đăng; dedupe bằng shortcode để khớp cả Actor cũ.
+- Workflow chạy tay có thể chọn riêng nền tảng để thử mà không quét lại năm nền tảng còn lại.

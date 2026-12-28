@@ -4,6 +4,11 @@ on:
     - cron: '0 23 * * *'
   workflow_dispatch:
     inputs:
+      platform:
+        description: Nền tảng muốn thu thập
+        type: choice
+        default: all
+        options: [all, facebook, tiktok, threads, weibo, xiaohongshu, youtube]
       retry_failed_only:
         description: Chỉ quét lại nền tảng bị lỗi
         type: boolean
@@ -59,6 +64,7 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          COLLECT_PLATFORM: ${{ inputs.platform || 'all' }}
           RETRY_FAILED_ONLY: ${{ inputs.retry_failed_only }}
         run: node scripts/collect.mjs
       - name: Publish updated dataset
