@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": null,
+  "budget": {
+    "month": null,
+    "reservedUsd": 0,
+    "monthlyBudgetUsd": 4.8
+  },
+  "platforms": {},
+  "posts": []
+}

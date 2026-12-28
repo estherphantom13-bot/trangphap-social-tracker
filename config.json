@@ -1,0 +1,63 @@
+{
+  "maxTotalChargeUsd": 0.05,
+  "monthlyBudgetUsd": 4.8,
+  "maxPostsPerPlatform": 20,
+  "actorTimeoutSeconds": 300,
+  "platforms": {
+    "facebook": {
+      "enabled": true,
+      "name": "Facebook",
+      "actor": "apify/facebook-hashtag-scraper",
+      "keywords": [
+        "TrangPhap"
+      ],
+      "maxPosts": 10
+    },
+    "tiktok": {
+      "enabled": true,
+      "name": "TikTok",
+      "actor": "clockworks/tiktok-hashtag-scraper",
+      "keywords": [
+        "TrangPhap"
+      ],
+      "maxPosts": 20
+    },
+    "threads": {
+      "enabled": true,
+      "name": "Threads",
+      "actor": "zinin/threads-search-scraper",
+      "keywords": [
+        "#TrangPhap",
+        "庄法"
+      ],
+      "maxPosts": 20
+    },
+    "weibo": {
+      "enabled": true,
+      "name": "Weibo",
+      "actor": "dataxapi/weibo-scraper",
+      "keywords": [
+        "庄法"
+      ],
+      "maxPosts": 20
+    },
+    "xiaohongshu": {
+      "enabled": true,
+      "name": "Xiaohongshu",
+      "actor": "dataxapi/xiaohongshu-scraper",
+      "keywords": [
+        "庄法"
+      ],
+      "maxPosts": 20
+    },
+    "youtube": {
+      "enabled": true,
+      "name": "YouTube",
+      "actor": "streamers/youtube-scraper",
+      "keywords": [
+        "Trang Pháp"
+      ],
+      "maxPosts": 20
+    }
+  }
+}
