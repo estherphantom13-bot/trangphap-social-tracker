@@ -1,72 +1,72 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T23:35:45.277Z",
+  "updatedAt": "2026-12-30T23:31:41.829Z",
   "budget": {
     "month": "2026-12",
-    "reservedUsd": 0.8,
+    "reservedUsd": 1.1,
     "monthlyBudgetUsd": 4.8
   },
   "platforms": {
     "facebook": {
       "enabled": true,
       "status": "success",
-      "message": "Quét 10 bài · 3 bài mới",
-      "lastAttemptAt": "2026-12-28T23:34:13.409Z",
-      "lastSuccessAt": "2026-12-28T23:34:24.569Z",
+      "message": "Quét 10 bài · 6 bài mới",
+      "lastAttemptAt": "2026-12-30T23:30:13.038Z",
+      "lastSuccessAt": "2026-12-30T23:30:34.267Z",
       "scanned": 10,
-      "added": 3
+      "added": 6
     },
     "tiktok": {
       "enabled": true,
       "status": "success",
-      "message": "Quét 16 bài · 12 bài mới",
-      "lastAttemptAt": "2026-12-28T23:34:24.571Z",
-      "lastSuccessAt": "2026-12-28T23:34:40.709Z",
+      "message": "Quét 16 bài · 14 bài mới",
+      "lastAttemptAt": "2026-12-30T23:30:34.269Z",
+      "lastSuccessAt": "2026-12-30T23:30:49.781Z",
       "scanned": 16,
-      "added": 12
+      "added": 14
     },
     "threads": {
       "enabled": true,
       "status": "success",
-      "message": "Quét 10 bài · 2 bài mới",
-      "lastAttemptAt": "2026-12-28T23:34:40.737Z",
-      "lastSuccessAt": "2026-12-28T23:35:02.099Z",
-      "scanned": 10,
-      "added": 2
+      "message": "Quét 8 bài · 8 bài mới · 2 dòng bỏ qua",
+      "lastAttemptAt": "2026-12-30T23:30:49.783Z",
+      "lastSuccessAt": "2026-12-30T23:31:05.375Z",
+      "scanned": 8,
+      "added": 8
     },
     "weibo": {
       "enabled": true,
-      "status": "warning",
-      "message": "Không có kết quả trả về",
-      "lastAttemptAt": "2026-12-28T23:35:02.100Z",
-      "lastSuccessAt": "2026-12-28T23:35:07.905Z",
-      "scanned": 0,
-      "added": 0
+      "status": "success",
+      "message": "Quét 10 bài · 10 bài mới",
+      "lastAttemptAt": "2026-12-30T23:31:05.376Z",
+      "lastSuccessAt": "2026-12-30T23:31:15.886Z",
+      "scanned": 10,
+      "added": 10
     },
     "xiaohongshu": {
       "enabled": true,
       "status": "warning",
       "message": "Không có kết quả trả về",
-      "lastAttemptAt": "2026-12-28T23:35:07.906Z",
-      "lastSuccessAt": "2026-12-28T23:35:13.571Z",
+      "lastAttemptAt": "2026-12-30T23:31:15.887Z",
+      "lastSuccessAt": "2026-12-30T23:31:21.194Z",
       "scanned": 0,
       "added": 0
     },
     "youtube": {
       "enabled": true,
       "status": "success",
-      "message": "Quét 14 bài · 8 bài mới",
-      "lastAttemptAt": "2026-12-28T23:35:13.572Z",
-      "lastSuccessAt": "2026-12-28T23:35:45.276Z",
+      "message": "Quét 14 bài · 9 bài mới",
+      "lastAttemptAt": "2026-12-30T23:31:21.195Z",
+      "lastSuccessAt": "2026-12-30T23:31:41.828Z",
       "scanned": 14,
-      "added": 8
+      "added": 9
     }
   },
   "monthlyChanges": {
     "2026-12": {
       "threads": {
-        "newPosts": 12,
-        "observations": 20,
+        "newPosts": 20,
+        "observations": 28,
         "like": 37,
         "comment": 1,
         "share": 1,
@@ -77,32 +77,32 @@
         "viewPairs": 8
       },
       "facebook": {
-        "newPosts": 3,
-        "observations": 10,
+        "newPosts": 9,
+        "observations": 20,
         "like": 0,
         "comment": 0,
         "share": 0,
-        "view": 6,
+        "view": 9,
         "likePairs": 0,
         "commentPairs": 0,
         "sharePairs": 0,
-        "viewPairs": 7
+        "viewPairs": 11
       },
       "tiktok": {
-        "newPosts": 12,
-        "observations": 16,
-        "like": 700,
-        "comment": 0,
-        "share": 10,
-        "view": 8627,
-        "likePairs": 4,
-        "commentPairs": 4,
-        "sharePairs": 4,
-        "viewPairs": 4
+        "newPosts": 26,
+        "observations": 32,
+        "like": 2504,
+        "comment": 4,
+        "share": 35,
+        "view": 32336,
+        "likePairs": 6,
+        "commentPairs": 6,
+        "sharePairs": 6,
+        "viewPairs": 6
       },
       "weibo": {
-        "newPosts": 0,
-        "observations": 0,
+        "newPosts": 10,
+        "observations": 10,
         "like": 0,
         "comment": 0,
         "share": 0,
@@ -125,20 +125,380 @@
         "viewPairs": 0
       },
       "youtube": {
-        "newPosts": 8,
-        "observations": 14,
-        "like": 16,
-        "comment": 14,
+        "newPosts": 17,
+        "observations": 28,
+        "like": 416,
+        "comment": 337,
         "share": 0,
-        "view": 8449,
-        "likePairs": 6,
-        "commentPairs": 6,
+        "view": 303669,
+        "likePairs": 11,
+        "commentPairs": 11,
         "sharePairs": 0,
-        "viewPairs": 6
+        "viewPairs": 11
       }
     }
   },
   "posts": [
+    {
+      "platform": "weibo",
+      "id": "5382088603992258",
+      "link": "https://weibo.com/6269582179/RyruYgKzg",
+      "publishedAt": "2026-12-30T23:29:39.000Z",
+      "like": 0,
+      "comment": 0,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4063703005057205299",
+      "link": "https://www.threads.com/@moc.mint_/post/DhlLFpJH0Qz",
+      "publishedAt": "2026-12-30T17:19:29.000Z",
+      "like": 72,
+      "comment": 3,
+      "share": 3,
+      "view": 710
+    },
+    {
+      "platform": "weibo",
+      "id": "5381995383226498",
+      "link": "https://weibo.com/9194384012/Ryp4Cdxmi",
+      "publishedAt": "2026-12-30T17:19:14.000Z",
+      "like": 13,
+      "comment": 2,
+      "share": 1,
+      "view": null
+    },
+    {
+      "platform": "youtube",
+      "id": "we1nFyDnSs4",
+      "link": "https://www.youtube.com/shorts/we1nFyDnSs4",
+      "publishedAt": "2026-12-30T16:50:24.000Z",
+      "like": 32,
+      "comment": 0,
+      "share": null,
+      "view": 937
+    },
+    {
+      "platform": "weibo",
+      "id": "5381986153663584",
+      "link": "https://weibo.com/6593901057/RyoPJfn44",
+      "publishedAt": "2026-12-30T16:42:34.000Z",
+      "like": 0,
+      "comment": 1,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "weibo",
+      "id": "5381985788757805",
+      "link": "https://weibo.com/8355272219/RyoP8AKiV",
+      "publishedAt": "2026-12-30T16:41:07.000Z",
+      "like": 0,
+      "comment": 1,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4063680228215443531",
+      "link": "https://www.threads.com/@mangoplusvn/post/DhlF6Mjj1BL",
+      "publishedAt": "2026-12-30T16:34:14.000Z",
+      "like": 135,
+      "comment": 10,
+      "share": 4,
+      "view": 981
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725134923492773133",
+      "link": "https://www.tiktok.com/@gogogo12513/video/7725134923492773133",
+      "publishedAt": "2026-12-30T16:29:09.000Z",
+      "like": 7,
+      "comment": 0,
+      "share": 0,
+      "view": 106
+    },
+    {
+      "platform": "weibo",
+      "id": "5381982503571155",
+      "link": "https://weibo.com/7322158538/RyoJQeZ1h",
+      "publishedAt": "2026-12-30T16:28:04.000Z",
+      "like": 1,
+      "comment": 1,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4063674506597763382",
+      "link": "https://www.threads.com/@__itsthaor.23/post/DhlEm74kgk2",
+      "publishedAt": "2026-12-30T16:24:16.000Z",
+      "like": 16,
+      "comment": 1,
+      "share": 0,
+      "view": 126
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725130958671711508",
+      "link": "https://www.tiktok.com/@meo_hm336/video/7725130958671711508",
+      "publishedAt": "2026-12-30T16:13:39.000Z",
+      "like": 52,
+      "comment": 1,
+      "share": 1,
+      "view": 342
+    },
+    {
+      "platform": "weibo",
+      "id": "5381978540212547",
+      "link": "https://weibo.com/5718737640/RyoDs0Tib",
+      "publishedAt": "2026-12-30T16:12:18.000Z",
+      "like": 3295,
+      "comment": 363,
+      "share": 129,
+      "view": null
+    },
+    {
+      "platform": "youtube",
+      "id": "gXjHemlq3cc",
+      "link": "https://www.youtube.com/watch?v=gXjHemlq3cc",
+      "publishedAt": "2026-12-30T16:02:47.000Z",
+      "like": 93,
+      "comment": 0,
+      "share": null,
+      "view": 1018
+    },
+    {
+      "platform": "youtube",
+      "id": "5QWXvuOfR28",
+      "link": "https://www.youtube.com/watch?v=5QWXvuOfR28",
+      "publishedAt": "2026-12-30T16:01:59.000Z",
+      "like": 28,
+      "comment": 0,
+      "share": null,
+      "view": 359
+    },
+    {
+      "platform": "weibo",
+      "id": "5381975935288672",
+      "link": "https://weibo.com/9141386898/RyozfmbPa",
+      "publishedAt": "2026-12-30T16:01:58.000Z",
+      "like": 47,
+      "comment": 8,
+      "share": 3,
+      "view": null
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725109411198356754",
+      "link": "https://www.tiktok.com/@sunseeshowbiz/video/7725109411198356754",
+      "publishedAt": "2026-12-30T14:50:05.000Z",
+      "like": 487,
+      "comment": 0,
+      "share": 43,
+      "view": 8865
+    },
+    {
+      "platform": "threads",
+      "id": "4063599429839438782",
+      "link": "https://www.threads.com/@gocnhocuachichang/post/DhkzibND0O-",
+      "publishedAt": "2026-12-30T13:54:29.000Z",
+      "like": 237,
+      "comment": 2,
+      "share": 2,
+      "view": 1480
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725091232938183954",
+      "link": "https://www.tiktok.com/@nhnguyt242/video/7725091232938183954",
+      "publishedAt": "2026-12-30T13:39:32.000Z",
+      "like": 82,
+      "comment": 1,
+      "share": 0,
+      "view": 989
+    },
+    {
+      "platform": "youtube",
+      "id": "NVFHo-ermN0",
+      "link": "https://www.youtube.com/watch?v=NVFHo-ermN0",
+      "publishedAt": "2026-12-30T13:30:31.000Z",
+      "like": 235,
+      "comment": 30,
+      "share": null,
+      "view": 2704
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725084111139884309",
+      "link": "https://www.tiktok.com/@tlnwr89909194/video/7725084111139884309",
+      "publishedAt": "2026-12-30T13:11:55.000Z",
+      "like": 53,
+      "comment": 0,
+      "share": 2,
+      "view": 291
+    },
+    {
+      "platform": "weibo",
+      "id": "5381924089503399",
+      "link": "https://weibo.com/9141386898/RyndCDSgD",
+      "publishedAt": "2026-12-30T12:35:57.000Z",
+      "like": 125,
+      "comment": 13,
+      "share": 3,
+      "view": null
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725072513528499464",
+      "link": "https://www.tiktok.com/@vienvunic/video/7725072513528499464",
+      "publishedAt": "2026-12-30T12:26:55.000Z",
+      "like": 100,
+      "comment": 0,
+      "share": 5,
+      "view": 576
+    },
+    {
+      "platform": "youtube",
+      "id": "_ZGC81YVVO0",
+      "link": "https://www.youtube.com/shorts/_ZGC81YVVO0",
+      "publishedAt": "2026-12-30T12:00:23.000Z",
+      "like": 0,
+      "comment": 1,
+      "share": null,
+      "view": 7
+    },
+    {
+      "platform": "youtube",
+      "id": "GCetQOMM30k",
+      "link": "https://www.youtube.com/shorts/GCetQOMM30k",
+      "publishedAt": "2026-12-30T10:54:54.000Z",
+      "like": 11,
+      "comment": 0,
+      "share": null,
+      "view": 920
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725048073390411026",
+      "link": "https://www.tiktok.com/@nhnguyt242/video/7725048073390411026",
+      "publishedAt": "2026-12-30T10:52:03.000Z",
+      "like": 661,
+      "comment": 12,
+      "share": 10,
+      "view": 8020
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725040432111013172",
+      "link": "https://www.tiktok.com/@sinhoon.official/video/7725040432111013172",
+      "publishedAt": "2026-12-30T10:22:25.000Z",
+      "like": 98,
+      "comment": 0,
+      "share": 0,
+      "view": 934
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725038825776352513",
+      "link": "https://www.tiktok.com/@keocua2changvaotcuaanky/video/7725038825776352513",
+      "publishedAt": "2026-12-30T10:16:11.000Z",
+      "like": 222,
+      "comment": 6,
+      "share": 6,
+      "view": 1909
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725038176074616085",
+      "link": "https://www.tiktok.com/@coryy_017/video/7725038176074616085",
+      "publishedAt": "2026-12-30T10:13:42.000Z",
+      "like": 892,
+      "comment": 12,
+      "share": 73,
+      "view": 7406
+    },
+    {
+      "platform": "tiktok",
+      "id": "7725035902916971782",
+      "link": "https://www.tiktok.com/@congg_showbiz/video/7725035902916971782",
+      "publishedAt": "2026-12-30T10:04:48.000Z",
+      "like": 762,
+      "comment": 6,
+      "share": 10,
+      "view": 12500
+    },
+    {
+      "platform": "tiktok",
+      "id": "7724960611196521734",
+      "link": "https://www.tiktok.com/@tuphap_quynh/video/7724960611196521734",
+      "publishedAt": "2026-12-30T05:12:39.000Z",
+      "like": 42,
+      "comment": 0,
+      "share": 1,
+      "view": 467
+    },
+    {
+      "platform": "weibo",
+      "id": "5381778283430764",
+      "link": "https://weibo.com/7314676091/RyjqseouU",
+      "publishedAt": "2026-12-30T02:56:34.000Z",
+      "like": 13,
+      "comment": 3,
+      "share": 0,
+      "view": null
+    },
+    {
+      "platform": "threads",
+      "id": "4063202191376274199",
+      "link": "https://www.threads.com/@moc.mint_/post/DhjZN2DklMX",
+      "publishedAt": "2026-12-30T00:44:41.000Z",
+      "like": 65,
+      "comment": 0,
+      "share": 1,
+      "view": 542
+    },
+    {
+      "platform": "threads",
+      "id": "4063186613991210611",
+      "link": "https://www.threads.com/@jinie.936/post/DhjVrKfEX5z",
+      "publishedAt": "2026-12-30T00:13:31.000Z",
+      "like": 85,
+      "comment": 1,
+      "share": 3,
+      "view": 915
+    },
+    {
+      "platform": "threads",
+      "id": "4063005003942690354",
+      "link": "https://www.threads.com/@keodeo251/post/DhisYY8o34y",
+      "publishedAt": "2026-12-29T18:12:41.000Z",
+      "like": 112,
+      "comment": 4,
+      "share": 1,
+      "view": 907
+    },
+    {
+      "platform": "threads",
+      "id": "4062934275778876782",
+      "link": "https://www.threads.com/@gocnhocuachichang/post/DhicTKNjxVu",
+      "publishedAt": "2026-12-29T15:52:10.000Z",
+      "like": 83,
+      "comment": 5,
+      "share": 1,
+      "view": 683
+    },
+    {
+      "platform": "weibo",
+      "id": "5381500893660259",
+      "link": "https://weibo.com/7848904370/Rycd3fmcr",
+      "publishedAt": "2026-12-29T08:34:19.000Z",
+      "like": 221,
+      "comment": 26,
+      "share": 6,
+      "view": null
+    },
     {
       "platform": "tiktok",
       "id": "7724334234650889479",
@@ -164,10 +524,10 @@
       "id": "7724323569764666637",
       "link": "https://www.tiktok.com/@twostinkyeggs/video/7724323569764666637",
       "publishedAt": "2026-12-28T12:01:27.000Z",
-      "like": 346,
-      "comment": 1,
-      "share": 7,
-      "view": 4344
+      "like": 762,
+      "comment": 5,
+      "share": 13,
+      "view": 7853
     },
     {
       "platform": "tiktok",
@@ -414,10 +774,10 @@
       "id": "7723960920895933703",
       "link": "https://www.tiktok.com/@sunseeshowbiz/video/7723960920895933703",
       "publishedAt": "2026-12-27T12:33:24.000Z",
-      "like": 2626,
+      "like": 4014,
       "comment": 13,
-      "share": 21,
-      "view": 40100
+      "share": 40,
+      "view": 60300
     },
     {
       "platform": "xiaohongshu",
@@ -428,6 +788,16 @@
       "comment": 3,
       "share": 1,
       "view": null
+    },
+    {
+      "platform": "tiktok",
+      "id": "7723955547736689927",
+      "link": "https://www.tiktok.com/@sunseeshowbiz/video/7723955547736689927",
+      "publishedAt": "2026-12-27T12:12:36.000Z",
+      "like": 752,
+      "comment": 11,
+      "share": 75,
+      "view": 25200
     },
     {
       "platform": "threads",
@@ -701,6 +1071,16 @@
     },
     {
       "platform": "tiktok",
+      "id": "7723664196055125266",
+      "link": "https://www.tiktok.com/@an.nt362/video/7723664196055125266",
+      "publishedAt": "2026-12-26T17:21:59.000Z",
+      "like": 380,
+      "comment": 7,
+      "share": 2,
+      "view": 4325
+    },
+    {
+      "platform": "tiktok",
       "id": "7723656324839509268",
       "link": "https://www.tiktok.com/@zpc.tp/video/7723656324839509268",
       "publishedAt": "2026-12-26T16:51:25.000Z",
@@ -824,10 +1204,10 @@
       "id": "a0lgpbwcBiA",
       "link": "https://www.youtube.com/watch?v=a0lgpbwcBiA",
       "publishedAt": "2026-12-25T12:00:07.000Z",
-      "like": 2200,
-      "comment": 949,
+      "like": 2600,
+      "comment": 1272,
       "share": null,
-      "view": 506834
+      "view": 799860
     },
     {
       "platform": "tiktok",
@@ -1057,7 +1437,7 @@
       "like": 2200,
       "comment": 133,
       "share": null,
-      "view": 181558
+      "view": 182504
     },
     {
       "platform": "threads",
@@ -1097,7 +1477,7 @@
       "like": 2600,
       "comment": 107,
       "share": null,
-      "view": 286931
+      "view": 287801
     },
     {
       "platform": "youtube",
@@ -1147,7 +1527,17 @@
       "like": 18000,
       "comment": 4248,
       "share": null,
-      "view": 1417103
+      "view": 1417481
+    },
+    {
+      "platform": "youtube",
+      "id": "18S8XBYKYVc",
+      "link": "https://www.youtube.com/shorts/18S8XBYKYVc",
+      "publishedAt": "2024-10-15T12:41:19.000Z",
+      "like": 2800,
+      "comment": 47,
+      "share": null,
+      "view": 92787
     },
     {
       "platform": "youtube",
@@ -1160,6 +1550,26 @@
       "view": 3809449
     },
     {
+      "platform": "youtube",
+      "id": "ENvKfd6Mq14",
+      "link": "https://www.youtube.com/watch?v=ENvKfd6Mq14",
+      "publishedAt": "2018-12-29T13:45:00.000Z",
+      "like": 230,
+      "comment": 20,
+      "share": null,
+      "view": 54279
+    },
+    {
+      "platform": "youtube",
+      "id": "FDuj1MQR9YE",
+      "link": "https://www.youtube.com/watch?v=FDuj1MQR9YE",
+      "publishedAt": "2016-08-10T17:03:05.000Z",
+      "like": 36000,
+      "comment": 2257,
+      "share": null,
+      "view": 4938903
+    },
+    {
       "platform": "facebook",
       "id": "1042533578127268",
       "link": "https://www.facebook.com/reel/1042533578127268/",
@@ -1168,6 +1578,26 @@
       "comment": null,
       "share": null,
       "view": 55140
+    },
+    {
+      "platform": "facebook",
+      "id": "1071203788986626",
+      "link": "https://www.facebook.com/reel/1071203788986626/",
+      "publishedAt": null,
+      "like": null,
+      "comment": null,
+      "share": null,
+      "view": 54736
+    },
+    {
+      "platform": "facebook",
+      "id": "1098649168535591",
+      "link": "https://www.facebook.com/100044564370592/videos/1098649168535591/",
+      "publishedAt": null,
+      "like": null,
+      "comment": null,
+      "share": null,
+      "view": 167980
     },
     {
       "platform": "facebook",
@@ -1221,6 +1651,16 @@
     },
     {
       "platform": "facebook",
+      "id": "1805214656902268",
+      "link": "https://www.facebook.com/antuongvtv/videos/1805214656902268/",
+      "publishedAt": null,
+      "like": null,
+      "comment": null,
+      "share": null,
+      "view": 189397
+    },
+    {
+      "platform": "facebook",
       "id": "2066943417502721",
       "link": "https://www.facebook.com/reel/2066943417502721/",
       "publishedAt": null,
@@ -1237,7 +1677,7 @@
       "like": null,
       "comment": null,
       "share": null,
-      "view": 79175
+      "view": 79177
     },
     {
       "platform": "facebook",
@@ -1261,13 +1701,43 @@
     },
     {
       "platform": "facebook",
+      "id": "407831221814496",
+      "link": "https://www.facebook.com/reel/407831221814496/",
+      "publishedAt": null,
+      "like": null,
+      "comment": null,
+      "share": null,
+      "view": 146683
+    },
+    {
+      "platform": "facebook",
       "id": "539328045708742",
       "link": "https://www.facebook.com/reel/539328045708742/",
       "publishedAt": null,
       "like": null,
       "comment": null,
       "share": null,
-      "view": 1473294
+      "view": 1473295
+    },
+    {
+      "platform": "facebook",
+      "id": "714961403423302",
+      "link": "https://www.facebook.com/TrangPhapOfficial/videos/714961403423302/",
+      "publishedAt": null,
+      "like": null,
+      "comment": null,
+      "share": null,
+      "view": 84889
+    },
+    {
+      "platform": "facebook",
+      "id": "865782741983263",
+      "link": "https://www.facebook.com/TrangPhapOfficial/videos/865782741983263/",
+      "publishedAt": null,
+      "like": null,
+      "comment": null,
+      "share": null,
+      "view": 60896
     },
     {
       "platform": "facebook",
